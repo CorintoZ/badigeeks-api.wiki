@@ -1,3 +1,5 @@
+![](https://imgur.com/bw2DZwb.jpeg)
+
 Welcome to the badigeeks-api wiki!
 
 We created this project to implement all we have learned during these last 6 weeks about Ruby on Rails.
